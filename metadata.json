@@ -1,0 +1,6 @@
+{
+  "name": "Abdullah Tyre Work",
+  "description": "Tyres Ki Sabse Bharosemand Dukan in Korba - High quality tubeless tyre puncture repairs, wheel alignment, stepney replacements, and nitrogen filling services in Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
